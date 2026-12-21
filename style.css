@@ -1,0 +1,606 @@
+/*Basic CSS Reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Body Styling*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F7FC;
+    color: #18181B;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #18181B;
+    color: #FFFFFF;
+    padding: 20px 60px;
+}
+
+/* Logo Styling */
+.logo h2 {
+    font-size: 26px;
+    color: #A78BFA;
+}
+
+/* Navigation Styling */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Navigation Links */
+nav ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Navigation Hover Effect */
+nav ul li a:hover {
+    color: #A78BFA;
+}
+
+/* Header Button */
+.header-button a {
+    display: inline-block;
+    background-color: #7C3AED;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Header Button Hover */
+.header-button a:hover {
+    background-color: #6D28D9;
+}
+
+/* Hero Section */
+#home {
+    background: linear-gradient(135deg, #18181B, #4C1D95);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* Hero Heading */
+#home h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+}
+
+/* Hero Paragraph */
+#home p {
+    font-size: 18px;
+    color: #E4E4E7;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* Hero Buttons */
+#home a {
+    display: inline-block;
+    background-color: #7C3AED;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Hero Button Hover */
+#home a:hover {
+    background-color: #6D28D9;
+}
+
+/* About Section */
+#about {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 80px 60px;
+}
+
+/* About Heading */
+#about h2 {
+    font-size: 32px;
+    color: #18181B;
+    margin-bottom: 25px;
+}
+
+/* About Paragraphs */
+#about p {
+    font-size: 17px;
+    color: #52525B;
+    max-width: 750px;
+    margin: 0 auto 15px;
+    line-height: 1.8;
+}
+
+/* Course Categories Section */
+#categories {
+    background-color: #F5F3FF;
+    text-align: center;
+    padding: 80px 60px;
+}
+
+/* Categories Heading */
+#categories h2 {
+    font-size: 32px;
+    color: #18181B;
+    margin-bottom: 40px;
+}
+
+/* Category Container */
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Category Cards */
+.category-card {
+    background-color: #FFFFFF;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+/* Category Card Heading */
+.category-card h3 {
+    color: #7C3AED;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Category Card Paragraph */
+.category-card p {
+    color: #52525B;
+    font-size: 15px;
+}
+
+/* Category Card Hover */
+.category-card:hover {
+    transform: translateY(-8px);
+}
+
+
+/* Popular Courses Section */
+#courses {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 80px 60px;
+}
+
+/* Courses Heading */
+#courses h2 {
+    font-size: 32px;
+    color: #18181B;
+    margin-bottom: 40px;
+}
+
+/* Course Container */
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Course Cards */
+.course-card {
+    background-color: #F5F3FF;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+/* Course Card Heading */
+.course-card h3 {
+    color: #7C3AED;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* Course Card Paragraph */
+.course-card p {
+    color: #52525B;
+    margin-bottom: 12px;
+}
+
+/* View Course Button */
+.course-card a {
+    display: inline-block;
+    background-color: #7C3AED;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Course Card Hover */
+.course-card:hover {
+    transform: translateY(-8px);
+}
+
+/* View Course Button Hover */
+.course-card a:hover {
+    background-color: #6D28D9;
+}
+
+
+/* Instructors Section */
+#instructors {
+    background-color: #F5F3FF;
+    text-align: center;
+    padding: 80px 60px;
+}
+
+/* Instructors Heading */
+#instructors h2 {
+    font-size: 32px;
+    color: #18181B;
+    margin-bottom: 40px;
+}
+
+/* Instructor Container */
+.instructor-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Instructor Cards */
+.instructor-card {
+    background-color: #FFFFFF;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+/* Instructor Name */
+.instructor-card h3 {
+    color: #7C3AED;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* Instructor Details */
+.instructor-card p {
+    color: #52525B;
+    margin-bottom: 8px;
+}
+
+/* Instructor Card Hover */
+.instructor-card:hover {
+    transform: translateY(-8px);
+}
+
+
+/* Testimonials Section */
+#testimonials {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 80px 60px;
+}
+
+/* Testimonials Heading */
+#testimonials h2 {
+    font-size: 32px;
+    color: #18181B;
+    margin-bottom: 40px;
+}
+
+/* Testimonial Container */
+.testimonial-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Testimonial Cards */
+.testimonial-card {
+    background-color: #F5F3FF;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+/* Testimonial Text */
+.testimonial-card p {
+    color: #52525B;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Student Name */
+.testimonial-card h3 {
+    color: #7C3AED;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+/* Testimonial Card Hover */
+.testimonial-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Contact Section */
+#contact {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 80px 60px;
+}
+
+/* Contact Heading */
+#contact h2 {
+    font-size: 32px;
+    color: #18181B;
+    margin-bottom: 15px;
+}
+
+/* Contact Paragraph */
+#contact p {
+    color: #52525B;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Contact Form */
+#contact form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Form Inputs and Textarea */
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D4D4D8;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+/* Input Focus Effect */
+#contact input:focus,
+#contact textarea:focus {
+    outline: none;
+    border-color: #7C3AED;
+}
+
+/* Contact Button */
+#contact button {
+    background-color: #7C3AED;
+    color: #FFFFFF;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Contact Button Hover */
+#contact button:hover {
+    background-color: #6D28D9;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #18181B;
+    color: #FFFFFF;
+    padding: 40px 60px;
+    text-align: center;
+}
+
+/* Footer Heading */
+footer h2 {
+    color: #A78BFA;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+/* Footer Paragraph */
+footer p {
+    color: #D4D4D8;
+    margin-bottom: 15px;
+}
+
+/* Footer Links */
+footer a {
+    color: #A78BFA;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+/* Footer Link Hover */
+footer a:hover {
+    color: #FFFFFF;
+}
+
+
+/* Tablet Responsive Design */
+@media (max-width: 992px) {
+
+    /* Header */
+    header {
+        padding: 20px 30px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    /* Categories */
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Courses */
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Instructors */
+    .instructor-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Testimonials */
+    .testimonial-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Section Spacing */
+    #about,
+    #categories,
+    #courses,
+    #instructors,
+    #testimonials,
+    #contact {
+        padding: 60px 30px;
+    }
+
+}
+
+
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    /* Header */
+    header {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    /* Hero Section */
+    #home {
+        padding: 70px 20px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    /* Section Spacing */
+    #about,
+    #categories,
+    #courses,
+    #instructors,
+    #testimonials,
+    #contact {
+        padding: 50px 20px;
+    }
+
+    /* Section Headings */
+    #about h2,
+    #categories h2,
+    #courses h2,
+    #instructors h2,
+    #testimonials h2,
+    #contact h2 {
+        font-size: 26px;
+    }
+
+    /* Cards - Single Column */
+    .category-container,
+    .course-container,
+    .instructor-container,
+    .testimonial-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    footer {
+        padding: 30px 20px;
+    }
+
+}
+
+
+
+
+/* Social Media Icons */
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-block;
+    color: #A78BFA;
+    font-size: 24px;
+    margin: 0 12px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Social Icon Hover */
+.social-links a:hover {
+    color: #FFFFFF;
+    transform: translateY(-4px);
+}
+
+
+/* Button Active State */
+button:active {
+    background-color: #5B21B6;
+    transform: scale(0.97);
+}
+
+/* Button Keyboard Focus State */
+button:focus-visible {
+    outline: 3px solid #A78BFA;
+    outline-offset: 3px;
+}
+
+/* Link Keyboard Focus State */
+a:focus-visible {
+    outline: 2px solid #A78BFA;
+    outline-offset: 4px;
+}
+
